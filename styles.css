@@ -1,0 +1,78 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f0f8ff;
+  color: #333;
+}
+header {
+  text-align: center;
+  background: #0077cc;
+  color: white;
+  padding: 20px;
+}
+h1 em {
+  color: #ffeb3b;
+}
+section {
+  margin: 30px auto;
+  width: 90%;
+  max-width: 700px;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+.video-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+iframe {
+  width: 320px;
+  height: 180px;
+  border: none;
+}
+button {
+  background: #0077cc;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+button:hover {
+  background: #005fa3;
+}
+.pregunta {
+  margin: 10px 0;
+}
+.drag-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.draggable {
+  background: #ffeb3b;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: grab;
+}
+.drop {
+  border: 2px dashed #0077cc;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  min-height: 40px;
+}

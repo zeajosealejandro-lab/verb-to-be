@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aprende el verbo TO BE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Aprende el verbo <em>TO BE</em></h1>
+    <p>Repasa la teoría, mira los videos y juega para practicar.</p>
+  </header>
+
+  <main>
+    <section id="explicacion">
+      <h2>Explicación del verbo <em>to be</em></h2>
+      <p>
+        El verbo <strong>to be</strong> significa <em>ser o estar</em>.  
+        Se usa para hablar de identidad, profesión, lugar o estado.  
+      </p>
+      <table>
+        <tr><th>Pronombre</th><th>Forma</th><th>Ejemplo</th></tr>
+        <tr><td>I</td><td>am</td><td>I am a student.</td></tr>
+        <tr><td>You</td><td>are</td><td>You are happy.</td></tr>
+        <tr><td>He / She / It</td><td>is</td><td>He is a teacher.</td></tr>
+        <tr><td>We</td><td>are</td><td>We are friends.</td></tr>
+        <tr><td>They</td><td>are</td><td>They are at school.</td></tr>
+      </table>
+    </section>
+
+    <section id="videos">
+      <h2>Videos para aprender</h2>
+      <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/KRyK79yP0oA?si=Yju3VDjEKTo0q0HU" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/_aMX5qI6kmI?si=L1-G3qvDDpK1uzzv" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="juego1">
+      <h2>Juego 1: Completa las oraciones</h2>
+      <p>Escribe en <strong>minúsculas</strong> la forma correcta del verbo <em>to be</em>.</p>
+      <div class="pregunta">I ___ a student. <input type="text" id="ans1"></div>
+      <div class="pregunta">They ___ happy. <input type="text" id="ans2"></div>
+      <div class="pregunta">He ___ from Colombia. <input type="text" id="ans3"></div>
+      <button onclick="verificarJuego1()">Comprobar</button>
+      <p id="resJuego1"></p>
+    </section>
+
+    <section id="juego2">
+      <h2>Juego 2: Selecciona la opción correcta</h2>
+      <p>Elige la forma adecuada del verbo <em>to be</em> para cada oración.</p>
+      <div class="pregunta">
+        She <select id="sel1">
+          <option value="">--</option>
+          <option value="am">am</option>
+          <option value="is">is</option>
+          <option value="are">are</option>
+        </select> a doctor.
+      </div>
+      <div class="pregunta">
+        We <select id="sel2">
+          <option value="">--</option>
+          <option value="am">am</option>
+          <option value="is">is</option>
+          <option value="are">are</option>
+        </select> at school.
+      </div>
+      <button onclick="verificarJuego2()">Comprobar</button>
+      <p id="resJuego2"></p>
+    </section>
+
+    <section id="juego3">
+      <h2>Juego 3: Arrastra la forma correcta</h2>
+      <p>Arrastra las palabras a los espacios correctos.</p>
+      <div class="drag-container">
+        <div class="draggable" draggable="true" id="drag-am">am</div>
+        <div class="draggable" draggable="true" id="drag-is">is</div>
+        <div class="draggable" draggable="true" id="drag-are">are</div>
+      </div>
+      <div class="drop-container">
+        <div class="drop" data-correct="am">I ___ happy.</div>
+        <div class="drop" data-correct="is">He ___ tall.</div>
+        <div class="drop" data-correct="are">They ___ friends.</div>
+      </div>
+      <button onclick="verificarJuego3()">Comprobar</button>
+      <p id="resJuego3"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Creado por José Alejandro Zea Ayala | Proyecto educativo del verbo TO BE</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
